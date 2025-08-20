@@ -4,11 +4,12 @@ Funktioner variabler og data struktur for min todo app
 
 **Datahentning**
 * Henter data fra LocalStorage. (Via datanavn)
-* Error - Hvis der ikke er noget data at hente send til
+* Error - Hvis der ikke er noget data at hente Opret tomt datasæt
+* Når dataene er hentede så så send det til Vurdering af data
 
 **Vudering af data**
-* Tjekker om det er den data vi leder efter og om vi kan bruge den.
-* hvis ja send til (Bygning)
+* Jeg sørger for min data sendes det de retter steder så siden kan bygges
+* Data sendes til bygning
 
 **Bygning**
-* Hvis dataen var noget vi kunne bruge så påbegynder den byggelse af siden.
+* Påbegynd bygning af  Landing page
